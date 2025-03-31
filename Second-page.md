@@ -1,0 +1,1 @@
+Hello, this is the second page of this wiki, that I'm experimenting with to understand how wikis work on Github. there is really nothing to see here, but feel free to have a look around, if you have time to waste
