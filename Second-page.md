@@ -9,3 +9,8 @@ Still nothing but I'm 150% sure I'm just pasting the wrong link, so
 
 ![QueerBeholder](https://imgs.search.brave.com/6yP3t6jJ0ptVQTR5Mwog7P-ONy1riXXS2k8I9lPigys/rs:fit:860:0:0:0/g:ce/aHR0cHM6Ly9zdHls/ZXMucmVkZGl0bWVk/aWEuY29tL3Q1XzJy/OWVpL3N0eWxlcy9j/b21tdW5pdHlJY29u/XzljZHVyYWVreXI0/ZDEucG5n)
 It did work, only problem is the positioning of the image and the text. I'm guessing that this "fix" (adding another blank line in between) will be enough, HOWEVER since I've seen on the [documentation](https://docs.github.com/en/get-started/writing-on-github/getting-started-with-writing-and-formatting-on-github/basic-writing-and-formatting-syntax) that a linebreak fixes the problem, I'm heading to find out how to insert a markdown linebreak
+So Here's a Linebreak\
+Here's another, done with two spaces apparently  
+And here's the last one, using HTML (which I've not been touching since high school)<br\>
+![QueerBeholder](https://imgs.search.brave.com/6yP3t6jJ0ptVQTR5Mwog7P-ONy1riXXS2k8I9lPigys/rs:fit:860:0:0:0/g:ce/aHR0cHM6Ly9zdHls/ZXMucmVkZGl0bWVk/aWEuY29tL3Q1XzJy/OWVpL3N0eWxlcy9j/b21tdW5pdHlJY29u/XzljZHVyYWVreXI0/ZDEucG5n)\
+Did it work? Let's find out.
