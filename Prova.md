@@ -1,4 +1,4 @@
 Welcome to the WikiTrial wiki!
 This is a first-time experiment to try and understand how to keep and mantain a wiki. This Repo doesn't really hold any meaningful content and is really just an experiment. Enjoy (what, I don't know, but still, enjoy)
 
-Let's see if I can link a page I've already created. I'm guessing it works somewhat like Obsidian, so if I do [[Second Page]] it should link. Oh look, it didn't, so I'm guessing I need the link button: 
+Let's see if I can link a page I've already created. I'm guessing it works somewhat like Obsidian, so if I do [[Second Page]] it should link. Oh look, it did! Great, now I'm going to experiment a little with markdown syntax by linking images and other stuff. However, I'm going to do so in the second page, so if you have time to waste go check it out. And I want to stress the word WASTE, as this is an experiment to find out how similar GitHub wikis are to Obsidian.
