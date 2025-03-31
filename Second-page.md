@@ -4,3 +4,4 @@ So, I'm finding out the footnote is unique and displayed under each note, so tha
 Now I'm going to try and add an Image (the first thing that popped out while searching "Free Copyright D&D" actually. I'm guessing i need to upload the image in the Repo, then i can link it, however I'm guessing I could also just link via the URL like this:
 ![QueerBeholder](https://www.reddit.com/r/DnD/comments/ttvh4m/copyright_free_art/)
 Let's see.
+No, that's not it. What about: ![QueerBeholder](https://www.reddit.com/r/DnD/comments/ttvh4m/copyright_free_art/)
