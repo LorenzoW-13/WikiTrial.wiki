@@ -1,0 +1,1 @@
+Not really 100% sure what a footer is and just opening it didn't really clarify, so I'm going to head towards the documentation to find out.
